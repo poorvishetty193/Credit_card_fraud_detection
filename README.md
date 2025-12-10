@@ -65,14 +65,6 @@ credit-card-fraud-detection/
 │   ├── public/
 │   │   ├── assets/
 │   │   │   └── ai-analysis.jpg
-│   │   ├── fraud_demo.csv
-│   │   ├── fraud_sample.csv
-│   │   ├── fraud_test_done.csv
-│   │   ├── fraud_test_final.csv
-│   │   ├── fraud_test_mixed.csv
-│   │   ├── fraud_test.csv
-│   │   ├── fraud_test1.csv
-│   │   ├── fraud_test2.csv
 │   │   ├── frauddetect.png
 │   │   └── sample.csv
 │   ├── package.json
